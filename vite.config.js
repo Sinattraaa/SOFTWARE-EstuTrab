@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   server: {
-    host: '192.168.1.37', // <- permite acceso desde otros dispositivos
+    host: '172.16.150.94', // <- permite acceso desde otros dispositivos
     port: 5174       // <- puedes cambiar el puerto si quieres
   }
 })
